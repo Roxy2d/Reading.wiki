@@ -1,0 +1,10 @@
+* Giuseppe Di Battista; Thomas Erlebach; Alexander Hall; Maurizio Patrignani; Maurizio Pizzonia; Thomas Schank, “Computing the Types of the Relationships Between Autonomous Systems,” IEEE/ACM Transactions on Networking 2007
+https://ieeexplore.ieee.org/abstract/document/4154752
+* Lixin Gao, “On inferring autonomous system relationships in the Internet,” IEEE/ACM Transactions on Networking, 2001
+https://ieeexplore.ieee.org/abstract/document/974527
+* G. Siganos and M. Faloutsos, "Analyzing BGP policies: methodology and tool," IEEE INFOCOM 2004
+https://ieeexplore.ieee.org/abstract/document/1354576
+* L. Subramanian, S. Agarwal, J. Rexford and R. H. Katz, "Characterizing the Internet hierarchy from multiple vantage points," Proceedings.Twenty-First Annual Joint Conference of the IEEE Computer and Communications Societies 2002
+https://ieeexplore.ieee.org/abstract/document/1019307
+* R. Govindan and A. Reddy, "An analysis of Internet inter-domain topology and route stability," Proceedings of INFOCOM '97
+https://ieeexplore.ieee.org/abstract/document/644557
