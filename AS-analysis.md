@@ -8,3 +8,7 @@ https://ieeexplore.ieee.org/abstract/document/1354576
 https://ieeexplore.ieee.org/abstract/document/1019307
 * R. Govindan and A. Reddy, "An analysis of Internet inter-domain topology and route stability," Proceedings of INFOCOM '97
 https://ieeexplore.ieee.org/abstract/document/644557
+
+* On the Importance of Being an AS: An Approach to Country-Level AS Rankings
+
+* Romain Fontugne, Anant Shah, and Emile Aben, The (thin) Bridges of AS Connectivity: Measuring Dependency using AS Hegemony
