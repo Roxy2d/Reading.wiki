@@ -9,6 +9,6 @@ https://ieeexplore.ieee.org/abstract/document/1019307
 * R. Govindan and A. Reddy, "An analysis of Internet inter-domain topology and route stability," Proceedings of INFOCOM '97
 https://ieeexplore.ieee.org/abstract/document/644557
 
-* On the Importance of Being an AS: An Approach to Country-Level AS Rankings
+* Bradley Huffaker, Romain Fontugne, Alexander Marder, kc claffy, On the Importance of Being an AS: An Approach to Country-Level AS Rankings. IMC'23
 
-* Romain Fontugne, Anant Shah, and Emile Aben, The (thin) Bridges of AS Connectivity: Measuring Dependency using AS Hegemony
+* Romain Fontugne, Anant Shah, and Emile Aben, The (thin) Bridges of AS Connectivity: Measuring Dependency using AS Hegemony. PAM'18
