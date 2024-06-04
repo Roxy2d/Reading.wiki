@@ -11,4 +11,6 @@ https://ieeexplore.ieee.org/abstract/document/644557
 
 * Bradley Huffaker, Romain Fontugne, Alexander Marder, kc claffy, On the Importance of Being an AS: An Approach to Country-Level AS Rankings. Proc. of IMC'23.
 
-* Romain Fontugne, Anant Shah, and Emile Aben, The (thin) Bridges of AS Connectivity: Measuring Dependency using AS Hegemony. Proc. of PAM, 2018.
+* Romain Fontugne, Anant Shah, and Emile Aben, The (thin) Bridges of AS Connectivity: Measuring Dependency using AS Hegemony. Proc. of PAM'18.
+
+* Bradley Huffaker, Romain Fontugne, Alexander Marder, kc claffy. On the Importance of Being an AS: An Approach to Country-Level AS Rankings. Proc.of IMC'23
