@@ -13,4 +13,6 @@ https://ieeexplore.ieee.org/abstract/document/644557
 
 * Romain Fontugne, Anant Shah, and Emile Aben, The (thin) Bridges of AS Connectivity: Measuring Dependency using AS Hegemony. Proc. of PAM'18.
 
+* Marjory Blumenthal, Ramesh Govindan, Ethan Katz-Bassett, Arvind Krishnamurthy, James McCauley, Nick Merrill, Tejas Narechania, Aurojit Panda, Scott Shenker. Can We Save The Public Internet? Proc. of VACM SIGCOMM Computer Communication Review 2023.
+
 * Guillermo Baltra, Xiao Song, John Heidemann. Ebb and Flow: Implications of ISP Address Dynamics. Proc. of PAM'24.
